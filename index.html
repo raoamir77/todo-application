@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, responsive daily task planner.">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="My Daily Tasks home">
+        <span class="brand-mark">✓</span>
+        <span>day<span class="brand-accent">list</span></span>
+      </a>
+      <span class="header-note">Make today count.</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR PERSONAL PLANNER</p>
+      <h1 id="page-title">My Daily Tasks<span>.</span></h1>
+      <p class="subtitle">A little progress each day adds up to big results.</p>
+    </section>
+
+    <section class="summary" aria-label="Task summary">
+      <div class="summary-card"><span class="summary-number">05</span><span class="summary-label">Total tasks</span></div>
+      <div class="summary-card"><span class="summary-number">03</span><span class="summary-label">In progress</span></div>
+      <div class="summary-card"><span class="summary-number">02</span><span class="summary-label">Completed</span></div>
+    </section>
+
+    <section class="panel add-panel" aria-labelledby="add-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">GET IT OUT OF YOUR HEAD</p><h2 id="add-heading">Add a new task</h2></div>
+        <span class="plus-icon" aria-hidden="true">＋</span>
+      </div>
+      <form class="task-form">
+        <div class="field field-title">
+          <label for="task-title">Task title</label>
+          <input id="task-title" name="task-title" type="text" placeholder="What do you need to do?">
+        </div>
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input id="due-date" name="due-date" type="date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option>
+          </select>
+        </div>
+        <button class="add-button" type="button">＋ Add Task</button>
+      </form>
+      <p class="form-note">This is a static design for Exercise 1. Form controls are not connected yet.</p>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="tasks-top">
+        <div><p class="eyebrow">STAY ON TRACK</p><h2 id="tasks-heading">Your tasks <span class="task-count">05</span></h2></div>
+        <div class="filters" role="group" aria-label="Task filters">
+          <button class="filter active" type="button">All <span>5</span></button>
+          <button class="filter" type="button">Active</button>
+          <button class="filter" type="button">Completed</button>
+        </div>
+      </div>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <label class="task-check"><input type="checkbox"><span class="custom-check"></span></label>
+          <div class="task-copy"><h3>Complete HTML assignment</h3><p>Due Jan 02, 2027</p></div>
+          <span class="priority high">High</span><div class="task-actions"><button type="button" aria-label="Edit task">Edit</button><button type="button" class="delete" aria-label="Delete task">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <label class="task-check"><input type="checkbox"><span class="custom-check"></span></label>
+          <div class="task-copy"><h3>Review JavaScript concepts</h3><p>Due Jan 03, 2027</p></div>
+          <span class="priority medium">Medium</span><div class="task-actions"><button type="button" aria-label="Edit task">Edit</button><button type="button" class="delete" aria-label="Delete task">Delete</button></div>
+        </li>
+        <li class="task-item completed">
+          <label class="task-check"><input type="checkbox" checked><span class="custom-check"></span></label>
+          <div class="task-copy"><h3>Organize project folders</h3><p>Completed · Dec 23, 2026</p></div>
+          <span class="priority low">Low</span><div class="task-actions"><button type="button" aria-label="Edit task">Edit</button><button type="button" class="delete" aria-label="Delete task">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <label class="task-check"><input type="checkbox"><span class="custom-check"></span></label>
+          <div class="task-copy"><h3>Read one chapter of a book</h3><p>Due Jan 04, 2027</p></div>
+          <span class="priority low">Low</span><div class="task-actions"><button type="button" aria-label="Edit task">Edit</button><button type="button" class="delete" aria-label="Delete task">Delete</button></div>
+        </li>
+        <li class="task-item completed">
+          <label class="task-check"><input type="checkbox" checked><span class="custom-check"></span></label>
+          <div class="task-copy"><h3>Plan the week ahead</h3><p>Completed · Dec 22, 2026</p></div>
+          <span class="priority medium">Medium</span><div class="task-actions"><button type="button" aria-label="Edit task">Edit</button><button type="button" class="delete" aria-label="Delete task">Delete</button></div>
+        </li>
+      </ul>
+    </section>
+    <footer class="site-footer"><span>© 2026 daylist</span><span>One task at a time.</span></footer>
+  </main>
+</body>
+</html>
